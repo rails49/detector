@@ -1,5 +1,12 @@
 # rails49 detector
 
+> The code moved to the folder
+> [`detector/`](https://github.com/rails49/rails49/tree/main/detector) of
+> `rails49/rails49`. This repository is archived. Its open issues were
+> transferred to `rails49/rails49`. Its tags and closed issues stay here. The
+> packages `@rails49/detector` on npm and `rails49-detector` on PyPI are no
+> longer maintained.
+
 The detector side of [rails49 occupancy](https://github.com/rails49/occupancy),
 which detects track occupancy on a model railroad from an overhead camera. This
 repository holds the training-data export, YOLO training, the model, and the
